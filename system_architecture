@@ -1,0 +1,14 @@
+===================================================
+ARSITEKTUR SISTEM AGENT AI - PREDIKSI ANTREAN KASIR
+===================================================
+
+[Sensor Pintu & POS] 
+       │
+       ▼ (Data Transaksi & Footfall)
+[Data Ingestion & Preprocessing] 
+       │
+       ▼ (Fitur Input Terstruktur)
+[Model Klasifikasi ML (Random Forest / XGBoost)] 
+       │
+       ▼ (Rekomendasi Jumlah Loket Optimal)
+[Sistem Notifikasi / Dashboard Kasir]
